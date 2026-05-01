@@ -4,7 +4,7 @@ echo " -- Install .Net Core -- "
 sudo yum -y install libunwind
 curl -L -O https://dot.net/v1/dotnet-install.sh
 sudo chmod u=rx dotnet-install.sh
-./dotnet-install.sh --channel 10.0 --version 10.0.100
+./dotnet-install.sh --channel latest --version 5.0.208
 echo " -- .Net Core is installed -- "
 
 echo " -- Setting is starting -- "
